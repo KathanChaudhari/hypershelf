@@ -187,3 +187,18 @@ This ensures role-based rules are enforced even if someone bypasses the UI.
   - `lib/auth.ts` *(auth + role helpers: requireIdentity / requireAdmin / getUserRole)*
   - `test.ts` *(whoAmI helper, if included)*
   - `_generated/` *(Convex generated types / api bindings)*
+
+  ## Features to make it fun (roadmap)
+
+- **One movie = one entry (no duplicates)**
+  - Prevent the same movie from being added multiple times.
+  - Use a stable identifier (e.g., `tmdbId` or normalized `link`) and enforce uniqueness per group.
+
+- **Friends groups (not public)**
+  - Replace the public shelf model with **group-based shelves**.
+  - Users create/join groups using group IDs (invite link / code), and only group members can view/add.
+  - it's friends hub not review site
+
+- **Comments + threads per movie**
+  - Add a comment under each movie with replies (threaded conversations).
+  - Keep it lightweight and fun (banter + serious takes), more like a group chat attached to a movie.
